@@ -1,0 +1,26 @@
+{
+  "name": "vibe-coding-plugins",
+  "owner": {
+    "name": "icarus-go",
+    "url": "https://github.com/icarus-go"
+  },
+  "metadata": {
+    "description": "Vibe Coding 插件集合：面向 Claude Code 的可安装插件和技能包",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "artifact-publisher",
+      "source": "./artifact-publisher/claude-code",
+      "description": "产物发布器：通过 /explain /summarize /review /ultra-plan 四个命令，把对话上下文、文件或 URL 转成精美的 HTML 产物或飞书文档",
+      "version": "1.0.0",
+      "author": {
+        "name": "icarus-go",
+        "url": "https://github.com/icarus-go"
+      },
+      "homepage": "https://github.com/icarus-go/vibe-coding-plugins",
+      "license": "MIT",
+      "category": "productivity"
+    }
+  ]
+}

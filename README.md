@@ -24,7 +24,23 @@
 
 ## 安装方式
 
-优先使用仓库根目录安装器：
+### 方式一：claude plugin add（推荐）
+
+先注册 marketplace（只需一次）：
+
+```bash
+claude marketplace add vibe-coding-plugins icarus-go/vibe-coding-plugins
+```
+
+之后直接安装插件：
+
+```bash
+claude plugin add artifact-publisher@vibe-coding-plugins
+```
+
+### 方式二：shell 脚本
+
+使用仓库根目录安装器：
 
 ```bash
 bash install.sh
