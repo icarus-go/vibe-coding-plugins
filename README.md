@@ -24,7 +24,21 @@
 
 ## 安装方式
 
-### 方式一：claude plugin add（推荐）
+### 方式一：对话内斜杠命令（推荐）
+
+在 Claude Code 对话框中直接输入，先注册 marketplace（只需一次）：
+
+```
+/marketplace add vibe-coding-plugins icarus-go/vibe-coding-plugins
+```
+
+之后直接安装插件：
+
+```
+/plugin add artifact-publisher@vibe-coding-plugins
+```
+
+### 方式二：claude CLI
 
 先注册 marketplace（只需一次）：
 
