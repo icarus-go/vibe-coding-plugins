@@ -7,6 +7,14 @@
 ```text
 .
 ├── install.sh
+├── artifact-publisher/
+│   └── claude-code/
+│       ├── install.sh
+│       ├── README.md
+│       ├── .claude-plugin/
+│       ├── agents/
+│       ├── commands/
+│       └── skills/
 └── study-coach/
     └── codex/
         ├── install.sh
@@ -31,6 +39,22 @@ bash install.sh
 
 ## 当前可用插件
 
+### `artifact-publisher / claude-code`
+
+产物发布器 Claude Code 插件，通过四个斜杠命令把对话上下文、文件或 URL 转成精美的 HTML 产物或飞书文档：
+
+- `/explain` — 解读产物（可视化解释型 HTML）
+- `/summarize` — 摘要产物（结构化摘要）
+- `/review` — 评审产物（代码带读指南）
+- `/ultra-plan` — 超级方案（多页 HTML Bundle）
+
+进入插件目录后运行二级安装器：
+
+```bash
+cd artifact-publisher/claude-code
+bash install.sh
+```
+
 ### `study-coach / codex`
 
 提供一组面向学习辅导场景的 Codex skills，包括：
@@ -49,11 +73,18 @@ bash install.sh
 
 ## 安装目标
 
+### Claude Code 插件（artifact-publisher）
+
+- 项目级：安装到启动安装器时所在目录的 `.claude/`
+- 用户级：安装到 `~/.claude/`
+
+### Codex 插件（study-coach）
+
 - 项目级：安装到启动安装器时所在目录的 `.codex/skills/`
 - 用户级：安装到 `${CODEX_HOME:-$HOME/.codex}/skills/`
 
 ## 开发说明
 
 - 根目录 `install.sh` 负责枚举 plugin 和工具目录
-- 插件目录下的 `install.sh` 负责具体技能安装逻辑
-- `.codex/` 和 `.idea/` 已默认忽略，不会进入版本控制
+- 插件目录下的 `install.sh` 负责具体安装逻辑
+- `.claude/`、`.codex/` 和 `.idea/` 已默认忽略，不会进入版本控制

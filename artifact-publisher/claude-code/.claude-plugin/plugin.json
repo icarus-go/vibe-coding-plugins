@@ -1,0 +1,9 @@
+{
+  "name": "artifact-publisher",
+  "version": "1.0.0",
+  "description": "产物发布器：通过解读 / 摘要 / 评审 / 超级方案四个命令，把对话上下文、文件或 URL 转成精美的 HTML 产物或飞书文档",
+  "author": {
+    "name": "icarus-go"
+  },
+  "license": "MIT"
+}
